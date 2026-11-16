@@ -28,7 +28,7 @@ NetApp Copy and Sync 대한 새 데이터 브로커 그룹을 만들 때 온프�
 +
 CentOS Stream은 지원되지 않습니다.
 
-** Red Hat Enterprise Linux 8.5, 8.8, 8.9 및 9.4
+** Red Hat Enterprise Linux 8.5, 8.8, 8.9, 9.4 및 9.8
 ** 로키 리눅스 9
 ** Ubuntu Server 20.04 LTS, 23.04 LTS 및 24.04 LTS
 ** SUSE Linux Enterprise Server 15 SP1
